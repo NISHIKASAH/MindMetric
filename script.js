@@ -1,13 +1,9 @@
-/* ==========================================================
-   MindMetric – frontend logic
-   Talks to the FastAPI backend: POST /predict
-   ========================================================== */
 
 (() => {
   "use strict";
 
   /* ---------- Configuration ---------- */
-  const API_BASE_URL = "https://mindmetric-463e.onrender.com/";
+  const API_BASE_URL = "https://mindmetric-463e.onrender.com";
   const PREDICT_URL = `${API_BASE_URL}/predict`;
   const REQUEST_TIMEOUT_MS = 15000;
 
